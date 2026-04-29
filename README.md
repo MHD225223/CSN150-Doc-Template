@@ -251,3 +251,5 @@ N/A
 **Solution:** Camera drivers were incorrect I needed to install the driver: [https://www.wch-ic.com/downloads/CH341SER_ZIP.html](https://github.com/martin-ger/esp32_nat_router).  I used file, "CH341SER.ZIP" and it worked.
 
 ## Final Report
+
+The project successfully resulted in a functional Live Video Streaming Server. The interface allows for real-time adjustments of resolution, brightness, and contrast, as well as the ability to "Get Still" images directly through a web browser.
